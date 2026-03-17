@@ -13,6 +13,7 @@ Linux- ja Windows-asetukset sisältävät samat asetukset, mutta tapa, jolla ne 
 | next-server | next-server 192.168.253.20 |
 | filename | filename prelinux.0" |
 
+[Debian org:n ohje](https://wiki.debian.org/PXEBootInstall#Installing_Debian_using_network_booting)
 Lisäksi tarvitaan tarkemmat määritykset käynnistystiedoston lataamiseksi. Seuraavassa esimerkissä on asetustiedosto `/etc/dhcp/dhcp.conf`: kokonaisuudessaan:
 
 ```shell
