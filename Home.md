@@ -6,7 +6,10 @@ Silloin, kun halutaan asentaa suuri määrä työasemia, asennus voidaan tehdä 
 # DCHP-palvelin
 
 DCHP-palvelin antaa työasemille niiden tarvitsemat IP-asetukset. PXE-käytössä on lisäksi määriteltävä, mistä osoitteesta asennusmedian sisältävät TFTP-palvelin löytyy sekä minkä niminen levytkuvatiedosto on. Lisäksi voidaan määritellä asetustiedostoja, jotka neuvovat, miten käyttöjärjestelmä pitää asentaa. Asetukset määritellään DHCP-lisäasetuksia (options). 
-Linux- ja Windows-asetukset sisältävät samat asetukset, mutta tapa, jolla ne määritellään eroaa ulkoisesti ja nimityksiltään jonkin verran. Yleisimmät Debian Linux lisäasetukset ilmenevät seuraavasta taulukosta:
+Linux- ja Windows-asetukset sisältävät samat asetukset, mutta tapa, jolla ne määritellään eroaa ulkoisesti ja nimityksiltään jonkin verran. 
+
+## DHCP-asetukset Linux-koneessa
+Yleisimmät Debian Linux lisäasetukset ilmenevät seuraavasta taulukosta:
 
 | Lisäasetus | Esimerkki |
 |---|---|
