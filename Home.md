@@ -42,18 +42,5 @@ group {
     }
   }
 }
-Pages 1
-Find a page or section…
-[Home](https://github.com/Raision-seudun-koulutuskuntayhtyma/Verkkoasennus/wiki)
-[PXE-asennus](https://github.com/Raision-seudun-koulutuskuntayhtyma/Verkkoasennus/wiki#pxe-asennus)
-[DHCP-palvelin](https://github.com/Raision-seudun-koulutuskuntayhtyma/Verkkoasennus/wiki#dhcp-palvelin)
-Clone this wiki locally
-https://github.com/Raision-seudun-koulutuskuntayhtyma/Verkkoasennus.wiki.git
-Footer
-© 2026 GitHub, Inc.
-Footer navigation
-[Terms](https://docs.github.com/site-policy/github-terms/github-terms-of-service)
-[Privacy](https://docs.github.com/site-policy/privacy-policies/github-privacy-statement)
-[Security](https://github.com/security)
 
 ```
